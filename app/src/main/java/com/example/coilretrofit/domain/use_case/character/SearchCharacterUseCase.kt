@@ -12,3 +12,4 @@ class SearchCharacterUseCase @Inject constructor(
         return repository.searchCharacter(name, page)
     }
 }
+

@@ -29,7 +29,6 @@ import kotlin.time.Duration.Companion.milliseconds
 // написать роль UseCase & Events(Dialog & UI) dependencies between them
 @HiltViewModel
 class CharacterViewModel @Inject constructor(
-    private val getCharacterByIdUseCase: GetCharacterByIdUseCase,
     private val getCharactersUseCase: GetCharactersUseCase,
     private val searchCharacterUseCase: SearchCharacterUseCase,
     private val toggleFavoriteUseCase: ToggleFavoriteUseCase,
@@ -40,7 +39,6 @@ class CharacterViewModel @Inject constructor(
     )
     val characterUiState = _characterUiState.asStateFlow()
     val searchText = MutableStateFlow("")
-
 
     fun onSearchQueryChange(
         query: String

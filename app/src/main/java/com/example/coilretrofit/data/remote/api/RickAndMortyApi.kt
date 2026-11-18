@@ -31,3 +31,4 @@ interface RickAndMortyApi {
         @Query("page") page: Int
     ): PaginateResponseDto<EpisodeDto>
 }
+

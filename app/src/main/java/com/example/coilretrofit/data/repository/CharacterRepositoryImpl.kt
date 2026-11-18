@@ -70,3 +70,4 @@ class CharacterRepositoryImpl @Inject constructor(
             }
     }
 }
+

@@ -13,3 +13,4 @@ import com.example.coilretrofit.data.local.entity.FavoriteCharacterEntity
 abstract class RickAndMortyDataBase: RoomDatabase() {
     abstract fun favoriteDao(): FavoriteDao
 }
+

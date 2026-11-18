@@ -19,3 +19,4 @@ class LocationRepositoryImpl @Inject constructor(
         }
     }
 }
+
