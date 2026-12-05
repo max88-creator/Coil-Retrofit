@@ -1,7 +1,5 @@
 package com.example.coilretrofit.domain.model
 
-import com.google.devtools.ksp.symbol.Origin
-
 data class Character(
     val id: Int,
     val name: String,

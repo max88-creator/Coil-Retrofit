@@ -1,5 +1,6 @@
 package com.example.coilretrofit.presentation.event
 
+import android.app.AlertDialog
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
