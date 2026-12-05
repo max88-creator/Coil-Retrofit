@@ -33,3 +33,4 @@ abstract class RepositoryModule {
     @Singleton
     abstract fun bindLocationRepository(locationRepositoryImpl: LocationRepositoryImpl): LocationRepository
 }
+

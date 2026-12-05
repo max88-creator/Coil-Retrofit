@@ -7,3 +7,4 @@ enum class ApiCategory(
     LOCATIONS("locations"),
     EPISODES("episodes")
 }
+

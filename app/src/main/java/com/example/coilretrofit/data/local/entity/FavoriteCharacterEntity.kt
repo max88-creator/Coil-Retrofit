@@ -17,3 +17,4 @@ data class FavoriteCharacterEntity(
     val episodesCount: Int,
     val imageUrl: String
 )
+

@@ -87,3 +87,4 @@ fun FavoriteCharacterEntity.toDomain(): Character = Character(
     location = location,
     episodesCount = episodesCount,
 )
+

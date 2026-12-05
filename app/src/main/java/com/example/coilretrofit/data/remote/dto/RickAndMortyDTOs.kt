@@ -53,3 +53,4 @@ data class PaginateResponseDto<T>(
     val info: PaginateInfoDto,
     val results: List<T>
 )
+
