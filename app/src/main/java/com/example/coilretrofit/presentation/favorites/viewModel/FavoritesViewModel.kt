@@ -1,22 +1,20 @@
-package com.example.coilretrofit.presentation.favorites
+package com.example.coilretrofit.presentation.favorites.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.example.coilretrofit.domain.model.Character
 import com.example.coilretrofit.domain.repositories.FavoriteRepository
-import com.example.coilretrofit.domain.use_case.favorite.IsFavoriteUseCase
 import com.example.coilretrofit.domain.use_case.favorite.ObserveFavoritesUseCase
-import com.example.coilretrofit.domain.use_case.favorite.ToggleFavoriteUseCase
 import com.example.coilretrofit.presentation.base.BaseViewModel
 import com.example.coilretrofit.presentation.event.DialogEvent
+import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
-
+@HiltViewModel
 class FavoritesViewModel @Inject constructor(
     private val repository: FavoriteRepository,
     private val observeFavoritesUseCase: ObserveFavoritesUseCase,
